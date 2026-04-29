@@ -1,16 +1,74 @@
-# React + Vite
+# Detailer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Premium-Fahrzeugaufbereitung & Mobilitätsdienstleistungen — Concept Page.
 
-Currently, two official plugins are available:
+## Übersicht
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Konzept-Seite (SPA) für einen Fahrzeugaufbereitungs- und Mobilitätsdienstleister. Die Seite präsentiert Dienstleistungen, Preispakete, eine Bildergalerie und ein Kontaktformular. Es handelt sich um ein Design-Konzept, keine produktive Website.
 
-## React Compiler
+**Live-Seiten:**
+- `/` — Startseite mit Hero-Carousel und Service-Übersicht
+- `/preise` — Preispakete (Essential, Performance, Prestige)
+- `/detailing` — Detailseite zur Fahrzeugaufbereitung
+- `/galerie` — Bildergalerie mit Lightbox
+- `/contact` — Kontaktformular
+- `/impressum` — Impressum
+- `/datenschutz` — Datenschutzerklärung
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech-Stack
 
-## Expanding the ESLint configuration
+| Bereich | Technologie |
+|---|---|
+| Framework | React 19 |
+| Build-Tool | Vite 8 |
+| Routing | React Router v7 |
+| Styling | Tailwind CSS 3 (Dark Mode via `class`) |
+| Animationen | Framer Motion |
+| Icons | Lucide React |
+| SEO | React Helmet Async |
+| Linting | ESLint 9 (Flat Config) |
+| Fonts | Space Grotesk, Work Sans (Google Fonts) |
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Projektstruktur
+
+```
+src/
+├── components/     # Wiederverwendbare UI-Komponenten
+├── data/           # Statische Daten (Services, Pricing, Gallery)
+├── hooks/          # Custom Hooks (useReducedMotion)
+├── pages/          # Seiten-Komponenten (Lazy-loaded)
+├── App.jsx         # Routing & Layout
+├── main.jsx        # Entry-Point
+└── index.css       # Tailwind + Custom Styles
+```
+
+## Entwicklung
+
+```bash
+# Abhängigkeiten installieren
+npm install
+
+# Dev-Server starten (mit HMR)
+npm run dev
+
+# Produktions-Build
+npm run build
+
+# Build-Vorschau lokal testen
+npm run preview
+
+# Linting
+npm run lint
+```
+
+**Voraussetzungen:** Node.js ≥ 20
+
+## Build
+
+- Code-Splitting: `framer-motion` wird in einen separaten Chunk ausgelagert
+- Sourcemaps sind im Produktions-Build aktiviert
+- `@`-Alias für `/src`-Imports verfügbar
+
+## Deployment
+
+Der `build`-Ordner (`dist/`) kann auf jedem Static-File-Hoster deployed werden (Netlify, Vercel, Cloudflare Pages, nginx, etc.). Für SPA-Routing muss sichergestellt sein, dass alle Pfade auf `index.html` fallen — die `404.html` im `public/`-Ordner dient als Fallback.
