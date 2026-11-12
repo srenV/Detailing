@@ -38,18 +38,22 @@ export default function Footer() {
         </div>
 
         <div className="flex flex-wrap justify-center gap-6">
-          <Link
-            to="/impressum"
+          <a
+            href="https://srenv.vercel.app/impressum"
+            target="_blank"
+            rel="noopener noreferrer"
             className="font-headline text-label-caps text-on-surface-variant hover:text-primary-container transition-colors"
           >
             Impressum
-          </Link>
-          <Link
-            to="/datenschutz"
+          </a>
+          <a
+            href="https://srenv.vercel.app/legal"
+            target="_blank"
+            rel="noopener noreferrer"
             className="font-headline text-label-caps text-on-surface-variant hover:text-primary-container transition-colors"
           >
             Datenschutz
-          </Link>
+          </a>
           <Link
             to="/contact"
             className="font-headline text-label-caps text-on-surface-variant hover:text-primary-container transition-colors"
@@ -97,7 +101,7 @@ export default function Footer() {
 
         <div className="flex flex-col items-center gap-2">
           <div className="font-headline text-label-caps text-primary-container">
-            © {new Date().getFullYear()} Detailer
+            © {new Date().getFullYear()} Detailer · Demo-Projekt
           </div>
           <a
             href="https://srenv.vercel.app/"

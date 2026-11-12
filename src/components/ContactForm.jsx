@@ -1,5 +1,4 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Send, CheckCircle, AlertCircle, Loader2, ChevronDown } from 'lucide-react'
 
@@ -38,44 +37,12 @@ export default function ContactForm() {
 
     setStatus('loading')
 
-    const accessKey = import.meta.env.VITE_WEB3FORMS_KEY
-    if (!accessKey) {
-      setStatus('error')
-      setErrorMsg('Kontaktformular nicht konfiguriert.')
-      return
-    }
-
-    const data = {
-      access_key: accessKey,
-      subject: `Neue Anfrage – ${form.service || 'Allgemein'}`,
-      from_name: form.name,
-      name: form.name,
-      email: form.email,
-      phone: form.phone,
-      service: form.service,
-      message: form.message,
-      consent: 'true',
-    }
-
-    try {
-      const res = await fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(data),
-      })
-      const result = await res.json()
-      if (result.success) {
-        setStatus('success')
-        setForm({ name: '', email: '', phone: '', service: '', message: '', consent: false })
-        setConsentError(false)
-      } else {
-        setStatus('error')
-        setErrorMsg(result.message || 'Ein Fehler ist aufgetreten.')
-      }
-    } catch (err) {
-      setStatus('error')
-      setErrorMsg('Netzwerkfehler. Bitte versuchen Sie es später erneut.')
-    }
+    // Demo-Projekt: Das Formular sendet nichts, es zeigt nur den Ablauf.
+    setTimeout(() => {
+      setStatus('success')
+      setForm({ name: '', email: '', phone: '', service: '', message: '', consent: false })
+      setConsentError(false)
+    }, 1200)
   }
 
   const inputClasses =
@@ -187,15 +154,15 @@ export default function ContactForm() {
           </div>
           <span className="text-sm text-zinc-700 dark:text-zinc-300 leading-relaxed">
             Ich habe die{' '}
-            <Link
-              to="/datenschutz"
+            <a
+              href="https://srenv.vercel.app/legal"
               target="_blank"
               rel="noopener noreferrer"
               className="text-[#F56A6A] hover:underline"
               onClick={(e) => e.stopPropagation()}
             >
               Datenschutzerklärung
-            </Link>
+            </a>
             {' '}gelesen und stimme der Verarbeitung meiner personenbezogenen Daten gemäß DSGVO zu. *
           </span>
         </label>
@@ -225,7 +192,7 @@ export default function ContactForm() {
             className="flex items-center gap-3 text-green-600 dark:text-green-400 bg-green-50 dark:bg-green-900/20 px-4 py-3 rounded-lg"
           >
             <CheckCircle className="w-5 h-5 flex-shrink-0" />
-            <span className="text-sm font-medium">Nachricht erfolgreich gesendet! Wir melden uns bald.</span>
+            <span className="text-sm font-medium">Demo: Die Anfrage wurde nicht gesendet, dieses Formular überträgt keine Daten.</span>
           </motion.div>
         )}
         {status === 'error' && (

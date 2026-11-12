@@ -6,21 +6,21 @@ import BeforeAfterSlider from '../components/BeforeAfterSlider'
 import SEO from '../components/SEO'
 
 const galleryImages = [
-  'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=80',
-  'https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=1200&q=80',
-  'https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80',
-  'https://images.unsplash.com/photo-1619405399517-d7fce0f13302?auto=format&fit=crop&w=1200&q=80',
-  'https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=1200&q=80',
+  '/images/unsplash/photo-1552519507-da3b142c6e3d-w1200.webp',
+  '/images/unsplash/photo-1520340356584-f9917d1eea6f-w1200.webp',
+  '/images/unsplash/photo-1619642751034-765dfdf7c58e-w1200.webp',
+  '/images/unsplash/photo-1619405399517-d7fce0f13302-w1200.webp',
+  '/images/unsplash/photo-1601362840469-51e4d8d58785-w1200.webp',
 ]
 
 const beforeAfterPairs = [
   {
-    before: 'https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=80',
-    after: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=80',
+    before: '/images/unsplash/photo-1502877338535-766e1452684a-w1200.webp',
+    after: '/images/unsplash/photo-1552519507-da3b142c6e3d-w1200.webp',
   },
   {
-    before: 'https://images.unsplash.com/photo-1549317661-bd32c8ce0afa?auto=format&fit=crop&w=1200&q=80',
-    after: 'https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=1200&q=80',
+    before: '/images/unsplash/photo-1503376780353-7e6692767b70-w1200.webp',
+    after: '/images/unsplash/photo-1619642751034-765dfdf7c58e-w1200.webp',
   },
 ]
 
@@ -144,7 +144,7 @@ export default function Detailing() {
             </div>
             <div className="h-[300px] md:h-[400px] rounded-lg overflow-hidden border border-black/5 dark:border-white/10">
               <img
-                src="https://images.unsplash.com/photo-1671719367451-7bf05ae9549c?auto=format&fit=crop&w=800&q=80"
+                src="/images/unsplash/photo-1671719367451-7bf05ae9549c-w800.webp"
                 alt="Bring & Abholservice"
                 className="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"
               />
@@ -163,9 +163,9 @@ export default function Detailing() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-gutter">
           {[
-            { title: 'Exterieur-Korrektur', price: 'AB €350', desc: 'Mehrstufige Lackkorrektur zur Entfernung von Hologrammen, Kratzern und Oxidation.', image: 'https://images.unsplash.com/photo-1619405399517-d7fce0f13302?auto=format&fit=crop&w=600&q=80' },
-            { title: 'Interieur-Restauration', price: 'AB €200', desc: 'Tiefenreinigung und Konditionierung von Leder, Alcantara und Stoffen.', image: 'https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=600&q=80' },
-            { title: 'Keramikbeschichtung', price: 'AB €800', desc: 'Langfristiger Schutz vor Umwelteinflüssen, UV-Strahlen und Mikrokratzern.', image: 'https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=600&q=80' },
+            { title: 'Exterieur-Korrektur', price: 'AB €350', desc: 'Mehrstufige Lackkorrektur zur Entfernung von Hologrammen, Kratzern und Oxidation.', image: '/images/unsplash/photo-1619405399517-d7fce0f13302-w600.webp' },
+            { title: 'Interieur-Restauration', price: 'AB €200', desc: 'Tiefenreinigung und Konditionierung von Leder, Alcantara und Stoffen.', image: '/images/unsplash/photo-1619642751034-765dfdf7c58e-w600.webp' },
+            { title: 'Keramikbeschichtung', price: 'AB €800', desc: 'Langfristiger Schutz vor Umwelteinflüssen, UV-Strahlen und Mikrokratzern.', image: '/images/unsplash/photo-1601362840469-51e4d8d58785-w600.webp' },
           ].map((item, idx) => (
             <motion.div
               key={item.title}

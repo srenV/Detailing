@@ -16,8 +16,12 @@ const Detailing = lazy(() => import('./pages/Detailing'))
 const Galerie = lazy(() => import('./pages/Galerie'))
 
 const Contact = lazy(() => import('./pages/Contact'))
-const Impressum = lazy(() => import('./pages/Impressum'))
-const Datenschutz = lazy(() => import('./pages/Datenschutz'))
+
+// Demo-Projekt: Impressum und Datenschutz des tatsächlichen Betreibers (alte Pfade leiten weiter)
+const External = ({ to }) => {
+  window.location.replace(to)
+  return null
+}
 const NotFound = lazy(() => import('./pages/NotFound'))
 
 function AnimatedRoutes() {
@@ -33,8 +37,8 @@ function AnimatedRoutes() {
           <Route path="/galerie" element={<Galerie />} />
 
           <Route path="/contact" element={<Contact />} />
-          <Route path="/impressum" element={<Impressum />} />
-          <Route path="/datenschutz" element={<Datenschutz />} />
+          <Route path="/impressum" element={<External to="https://srenv.vercel.app/impressum" />} />
+          <Route path="/datenschutz" element={<External to="https://srenv.vercel.app/legal" />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </PageTransition>

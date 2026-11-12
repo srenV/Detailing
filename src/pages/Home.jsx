@@ -45,7 +45,7 @@ export default function Home() {
         <section className="relative min-h-[80vh] md:min-h-[921px] flex flex-col justify-center items-center px-4 md:px-margin-edge">
           <div className="absolute inset-0 z-0">
             <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#f5f5f5]/40 via-[60%] to-[#f5f5f5] dark:from-transparent dark:via-[#101417]/40 dark:via-[60%] dark:to-[#101417]"></div>
-            <div className="absolute inset-0 opacity-10 dark:opacity-20 bg-[url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=80')] bg-cover bg-center"></div>
+            <div className="absolute inset-0 opacity-10 dark:opacity-20 bg-[url('/images/unsplash/photo-1492144534655-ae79c964c9d7-w1600.webp')] bg-cover bg-center"></div>
             <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#F56A6A]/5 dark:bg-primary-container/5 rounded-full blur-[150px] pointer-events-none"></div>
           </div>
           <div className="z-10 text-center max-w-4xl mx-auto mt-20 min-w-0 px-4">
@@ -242,7 +242,7 @@ export default function Home() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-0">
               <div className="relative h-[280px] md:h-[400px] overflow-hidden">
                 <img
-                  src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=80"
+                  src="/images/unsplash/photo-1552519507-da3b142c6e3d-w800.webp"
                   alt="Fahrzeugaufbereitung"
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                 />

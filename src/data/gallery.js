@@ -8,7 +8,7 @@ export const categories = [
 export const galleryImages = [
   {
     id: 'ext-1',
-    src: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/unsplash/photo-1552519507-da3b142c6e3d-w1200.webp',
     width: 1200,
     height: 800,
     alt: 'Schwarzer Sportwagen – Perfekte Lackkorrektur',
@@ -16,7 +16,7 @@ export const galleryImages = [
   },
   {
     id: 'ext-2',
-    src: 'https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?auto=format&fit=crop&w=800&q=80',
+    src: '/images/unsplash/photo-1520340356584-f9917d1eea6f-w800.webp',
     width: 800,
     height: 1200,
     alt: 'Fahrzeugdokus – Spiegelnder Lack',
@@ -24,7 +24,7 @@ export const galleryImages = [
   },
   {
     id: 'ext-3',
-    src: 'https://images.unsplash.com/photo-1619405399517-d7fce0f13302?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/unsplash/photo-1619405399517-d7fce0f13302-w1200.webp',
     width: 1200,
     height: 900,
     alt: 'Rote Keramikbeschichtung – Tiefenglanz',
@@ -32,7 +32,7 @@ export const galleryImages = [
   },
   {
     id: 'ext-4',
-    src: 'https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/unsplash/photo-1601362840469-51e4d8d58785-w1200.webp',
     width: 1200,
     height: 800,
     alt: 'Keramikversiegelung – Wasserperlen-Effekt',
@@ -40,7 +40,7 @@ export const galleryImages = [
   },
   {
     id: 'int-1',
-    src: 'https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?auto=format&fit=crop&w=800&q=80',
+    src: '/images/unsplash/photo-1619642751034-765dfdf7c58e-w800.webp',
     width: 800,
     height: 1000,
     alt: 'Innenraum-Tiefenreinigung – Lederaufbereitung',
@@ -48,7 +48,7 @@ export const galleryImages = [
   },
   {
     id: 'int-2',
-    src: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/unsplash/photo-1503376780353-7e6692767b70-w1200.webp',
     width: 1200,
     height: 800,
     alt: 'Cockpit-Detailing – Makellose Instrumente',
@@ -56,7 +56,7 @@ export const galleryImages = [
   },
   {
     id: 'int-3',
-    src: 'https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&w=800&q=80',
+    src: '/images/unsplash/photo-1605559424843-9e4c228bf1c2-w800.webp',
     width: 800,
     height: 600,
     alt: 'Lederpflege – Sportsitz-Aufbereitung',
@@ -64,7 +64,7 @@ export const galleryImages = [
   },
   {
     id: 'ba-1',
-    src: 'https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/unsplash/photo-1502877338535-766e1452684a-w1200.webp',
     width: 1200,
     height: 800,
     alt: 'Vorher – Verwitterter Klarlack',
@@ -72,7 +72,7 @@ export const galleryImages = [
   },
   {
     id: 'ba-2',
-    src: 'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/unsplash/photo-1552519507-da3b142c6e3d-w1200.webp',
     width: 1200,
     height: 800,
     alt: 'Nachher – Showroom-Finish nach Paint Correction',
@@ -80,7 +80,7 @@ export const galleryImages = [
   },
   {
     id: 'ext-5',
-    src: 'https://images.unsplash.com/photo-1549317661-bd32c8ce0afa?auto=format&fit=crop&w=800&q=80',
+    src: '/images/unsplash/photo-1503376780353-7e6692767b70-w800.webp',
     width: 800,
     height: 1100,
     alt: 'Felgenreinigung Premium',
@@ -88,7 +88,7 @@ export const galleryImages = [
   },
   {
     id: 'ba-3',
-    src: 'https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/unsplash/photo-1492144534655-ae79c964c9d7-w1200.webp',
     width: 1200,
     height: 800,
     alt: 'Nach der Keramikbeschichtung – Wasserabperlung',
@@ -96,7 +96,7 @@ export const galleryImages = [
   },
   {
     id: 'int-4',
-    src: 'https://images.unsplash.com/photo-1671719367451-7bf05ae9549c?auto=format&fit=crop&w=1200&q=80',
+    src: '/images/unsplash/photo-1671719367451-7bf05ae9549c-w1200.webp',
     width: 1200,
     height: 900,
     alt: 'Bring & Abholservice – Fahrzeug wird übergeben',

@@ -236,7 +236,7 @@ export default function Pricing() {
         <section className="relative min-h-[80vh] md:min-h-[921px] flex flex-col justify-center items-center px-4 md:px-margin-edge">
           <div className="absolute inset-0 z-0">
             <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#f5f5f5]/40 via-[60%] to-[#f5f5f5] dark:from-transparent dark:via-[#101417]/40 dark:via-[60%] dark:to-[#101417]"></div>
-            <div className="absolute inset-0 opacity-10 dark:opacity-20 bg-[url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1600&q=80')] bg-cover bg-center grayscale"></div>
+            <div className="absolute inset-0 opacity-10 dark:opacity-20 bg-[url('/images/unsplash/photo-1492144534655-ae79c964c9d7-w1600.webp')] bg-cover bg-center grayscale"></div>
           </div>
 
           <div className="z-10 text-center max-w-4xl mx-auto mt-20 min-w-0 px-4">

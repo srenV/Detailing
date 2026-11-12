@@ -1,6 +1,6 @@
 import { Helmet } from 'react-helmet-async'
 
-export default function SEO({ title, description, image = 'https://images.unsplash.com/photo-1601362840469-51e4d8d58785?auto=format&fit=crop&w=1200&q=80', url }) {
+export default function SEO({ title, description, image = 'https://detailing-pink.vercel.app/images/unsplash/photo-1601362840469-51e4d8d58785-w1200.webp', url }) {
   const siteTitle = 'Detailer'
   const fullTitle = title ? `${title} | ${siteTitle}` : siteTitle
   const canonical = `https://detailer.de${url || ''}`

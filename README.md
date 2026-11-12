@@ -12,8 +12,8 @@ Konzept-Seite (SPA) für einen Fahrzeugaufbereitungs- und Mobilitätsdienstleist
 - `/detailing` — Detailseite zur Fahrzeugaufbereitung
 - `/galerie` — Bildergalerie mit Lightbox
 - `/contact` — Kontaktformular
-- `/impressum` — Impressum
-- `/datenschutz` — Datenschutzerklärung
+- `/impressum` — Weiterleitung auf srenv.vercel.app/impressum (Demo-Projekt)
+- `/datenschutz` — Weiterleitung auf srenv.vercel.app/legal (Demo-Projekt)
 
 ## Tech-Stack
 
